@@ -19,7 +19,10 @@ export default function Footer() {
               Cedar Crest Inn
             </h3>
             <p className="text-sm">
-              <a href="tel:18283732300" className="hover:underline">
+              <a
+                href="tel:18283732300"
+                className="hover:underline no-underline text-secondary"
+              >
                 (828) 373-2300
               </a>
             </p>
@@ -32,11 +35,14 @@ export default function Footer() {
 
           {/* Beaufort House Inn */}
           <div>
-            <h3 className="font-serif text-lg font-semibold mb-1">
+            <h3 className="font-serif text-lg font-semibold mb-1 ">
               Beaufort House Inn
             </h3>
             <p className="text-sm">
-              <a href="tel:18287134100" className="hover:underline">
+              <a
+                href="tel:18287134100"
+                className="hover:underline no-underline text-secondary  "
+              >
                 (828) 713-4100
               </a>
             </p>
@@ -53,7 +59,10 @@ export default function Footer() {
               Albemarle Inn
             </h3>
             <p className="text-sm">
-              <a href="tel:18283732300" className="hover:underline">
+              <a
+                href="tel:18283732300"
+                className="hover:underline no-underline text-secondary font-heit"
+              >
                 (828) 373-2300
               </a>
             </p>
