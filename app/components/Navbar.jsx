@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 
 const baseStyle = "text-secondary no-underline";
 const activeClass = "underline";
-const inactiveClass = "hover:bg-secondary hover:text-main ";
+const inactiveClass = "hover:underline ";
 
 export default function Navbar() {
   const pathname = usePathname();
