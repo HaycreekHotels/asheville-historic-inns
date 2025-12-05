@@ -50,15 +50,15 @@ export default function Navbar() {
         <Link
           href="/event-hosting"
           className={`${baseStyle} ${
-            pathname === "/events" ? activeClass : inactiveClass
+            pathname === "/event-hosting" ? activeClass : inactiveClass
           }`}
         >
           Events
         </Link>
         <Link
-          href="/packages"
+          href="/our-packages"
           className={`${baseStyle} ${
-            pathname === "/packages" ? activeClass : inactiveClass
+            pathname === "/our-packages" ? activeClass : inactiveClass
           }`}
         >
           Packages
