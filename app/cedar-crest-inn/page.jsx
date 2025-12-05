@@ -1,5 +1,6 @@
 import LogoHeader from "../components/LogoHeader";
 import BasicHeader from "../components/BasicHeader";
+import DoubleImage from "../components/DoubleImage";
 
 export default function page() {
   return (
@@ -27,6 +28,13 @@ export default function page() {
           ]}
         />
       </section>
+      {/* Image Gallery */}
+      <DoubleImage
+        image1="/images/Ceader/Int-ceader-1.png"
+        alt1="A lavious chair place at the top of wodden stairs with historic floral wallpaper and blue curtains."
+        image2="/images/Ceader/int-ceader-2.png"
+        alt2="Historic stay in a king size bed room with orginal wooden fixtures and green chair."
+      />
     </main>
   );
 }
