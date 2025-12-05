@@ -61,6 +61,7 @@ export default function page() {
       />
       {/* What Awaits You */}
       <WhatAwaitsYou
+        title="What Awaits You"
         imageSrc="/images/Ceader/Int-ceader-3.png"
         imageAlt="Guest Bathroom with hard wood floors, full body mirror, and complimentry towels and toiltries"
         items={whatAwaitsItems}

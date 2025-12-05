@@ -36,7 +36,7 @@ export default function DoubleImage({ image1, alt1, image2, alt2 }) {
   return (
     <section
       ref={imageContainer}
-      className="bg-main flex flex-col md:flex-row justify-center items-center gap-12 py-8 px-8 md:px-2 md:py-12"
+      className="bg-main flex flex-col md:flex-row justify-center items-center gap-12 py-8 px-8 md:px-44 md:py-12 lg:px-24"
     >
       <div className="image-wrapper">
         <img src={image1} alt={alt1} />

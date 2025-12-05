@@ -61,6 +61,7 @@ export default function page() {
       />
       {/* What Awaits You */}
       <WhatAwaitsYou
+        title="What Awaits You"
         imageSrc="/images/Albemerle/ex-albemerle-1.png"
         imageAlt="Exterior of the Albemarle Inn back patio with iron patio furnitre in a sunny,warm spot. "
         items={whatAwaitsItems}

@@ -48,7 +48,7 @@ export default function Navbar() {
           Albemarle Inn
         </Link>
         <Link
-          href="/events"
+          href="/event-hosting"
           className={`${baseStyle} ${
             pathname === "/events" ? activeClass : inactiveClass
           }`}
