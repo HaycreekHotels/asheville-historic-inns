@@ -64,9 +64,9 @@ export default function Navbar() {
           Packages
         </Link>
         <Link
-          href="/contact"
+          href="/contact-us"
           className={`${baseStyle} ${
-            pathname === "/contact" ? activeClass : inactiveClass
+            pathname === "/contact-us" ? activeClass : inactiveClass
           }`}
         >
           Contact
