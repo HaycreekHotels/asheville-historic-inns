@@ -48,25 +48,25 @@ export default function Navbar() {
           Albemarle Inn
         </Link>
         <Link
-          href="/events"
+          href="/event-hosting"
           className={`${baseStyle} ${
-            pathname === "/events" ? activeClass : inactiveClass
+            pathname === "/event-hosting" ? activeClass : inactiveClass
           }`}
         >
           Events
         </Link>
         <Link
-          href="/packages"
+          href="/our-packages"
           className={`${baseStyle} ${
-            pathname === "/packages" ? activeClass : inactiveClass
+            pathname === "/our-packages" ? activeClass : inactiveClass
           }`}
         >
           Packages
         </Link>
         <Link
-          href="/contact"
+          href="/contact-us"
           className={`${baseStyle} ${
-            pathname === "/contact" ? activeClass : inactiveClass
+            pathname === "/contact-us" ? activeClass : inactiveClass
           }`}
         >
           Contact
