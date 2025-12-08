@@ -26,13 +26,7 @@ export default function page() {
   return (
     <main className="py-12 md:py-16">
       <div className="max-w-6xl mx-auto px-4 md:px-6">
-        <section className="grid gap-10 md:grid-cols-[minmax(0,1.1fr)_minmax(0,1.4fr)] items-start">
-          {/* Left: Map + inn list */}
-          <MapAndInnsCard inns={contactInns} />
-
-          {/* Right: Contact form */}
-          <ContactForm />
-        </section>
+        <section className="grid gap-10 md:grid-cols-[minmax(0,1.1fr)_minmax(0,1.4fr)] items-start"></section>
       </div>
     </main>
   );
